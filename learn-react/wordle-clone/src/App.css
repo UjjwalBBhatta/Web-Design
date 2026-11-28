@@ -1,0 +1,160 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  margin: 0;
+}
+
+.app {
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 5px;
+}
+
+.message {
+  height: 20px;
+  color: #c0392b;
+  margin: 5px 0 15px 0;
+}
+
+/* the board */
+.board {
+  margin-bottom: 25px;
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+}
+
+.tile {
+  width: 55px;
+  height: 55px;
+  border: 2px solid #d3d6da;
+  margin: 3px;
+  font-size: 28px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tile-filled {
+  border-color: #878a8c;
+}
+
+.tile-correct {
+  background-color: #6aaa64;
+  border-color: #6aaa64;
+  color: white;
+}
+
+.tile-present {
+  background-color: #c9b458;
+  border-color: #c9b458;
+  color: white;
+}
+
+.tile-absent {
+  background-color: #787c7e;
+  border-color: #787c7e;
+  color: white;
+}
+
+/* the keyboard */
+.keyboard-row {
+  display: flex;
+  justify-content: center;
+}
+
+.key {
+  background-color: #d3d6da;
+  border: none;
+  border-radius: 4px;
+  height: 50px;
+  min-width: 35px;
+  margin: 3px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.key-wide {
+  min-width: 60px;
+}
+
+.key-correct {
+  background-color: #6aaa64;
+  color: white;
+}
+
+.key-present {
+  background-color: #c9b458;
+  color: white;
+}
+
+.key-absent {
+  background-color: #787c7e;
+  color: white;
+}
+
+/* score and guess counter */
+.score {
+  margin: 0;
+  font-weight: bold;
+}
+
+.guess-counter {
+  margin: 3px 0 0 0;
+  color: #555555;
+}
+
+.new-word-button {
+  margin-top: 15px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+/* win and game over popups */
+.modal-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal {
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.solution {
+  font-size: 32px;
+  font-weight: bold;
+  letter-spacing: 4px;
+}
+
+button {
+  font-size: 14px;
+}
+
+.win-title {
+  color: #3a7d34;
+}
+
+.lose-title {
+  color: #c0392b;
+}
+
+.modal button {
+  padding: 8px 16px;
+  cursor: pointer;
+}
