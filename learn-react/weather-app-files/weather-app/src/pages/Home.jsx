@@ -12,10 +12,8 @@ const cities = [
 ]
 
 function Home() {
-  // London is the default city
   const [cityName, setCityName] = useState('London')
 
-  // read the saved unit from local storage when the page first loads
   const [unit, setUnit] = useState(() => {
     const saved = localStorage.getItem('unit')
     return saved === 'fahrenheit' ? 'fahrenheit' : 'celsius'
@@ -24,7 +22,6 @@ function Home() {
   const city = cities.find((c) => c.name === cityName)
   const { weather, loading, error } = useWeather(city, unit)
 
-  // save the unit every time it changes
   useEffect(() => {
     localStorage.setItem('unit', unit)
   }, [unit])

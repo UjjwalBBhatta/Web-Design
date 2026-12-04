@@ -1,6 +1,5 @@
 import { useState, useEffect } from 'react'
 
-// weather codes from open-meteo turned into words
 const codes = {
   0: 'Clear sky',
   1: 'Mainly clear',
@@ -30,7 +29,6 @@ function useWeather(city, unit) {
   const [error, setError] = useState('')
 
   useEffect(() => {
-    // ignore is here so an old request cant overwrite a newer one
     let ignore = false
 
     const url =
@@ -69,7 +67,6 @@ function useWeather(city, unit) {
     }
   }, [city, unit])
 
-  // still loading when there is no data for the current city and unit yet
   const loading = !error && (weather === null || weather.key !== city.name + '-' + unit)
 
   return { weather, loading, error }
