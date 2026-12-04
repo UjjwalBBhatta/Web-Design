@@ -1,0 +1,167 @@
+/* ---------- main app ---------- */
+.app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* ---------- navbar ---------- */
+.navbar {
+  background-color: #1e3a5f;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  font-size: 24px;
+}
+
+.links a {
+  margin-left: 20px;
+  font-size: 18px;
+  color: white;
+}
+
+/* ---------- page ---------- */
+.page {
+  width: 600px;
+  margin: 40px auto;
+  background-color: white;
+  padding: 30px;
+  border: 1px solid gray;
+  border-radius: 10px;
+}
+
+.page p {
+  margin-bottom: 10px;
+}
+
+.page ul {
+  margin-left: 30px;
+  margin-top: 10px;
+}
+
+.page li {
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+/* ---------- controls on the home page ---------- */
+.controls {
+  margin-bottom: 25px;
+}
+
+.controls label {
+  font-size: 18px;
+}
+
+select {
+  padding: 6px;
+  font-size: 16px;
+  margin-right: 15px;
+}
+
+.unit-btn {
+  padding: 8px 14px;
+  font-size: 16px;
+  background-color: #1e3a5f;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.unit-btn:hover {
+  background-color: #2e5a8f;
+}
+
+/* ---------- weather card ---------- */
+.weather-card {
+  background-color: #cfe5f7;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  border: 2px solid #1e3a5f;
+}
+
+.city-name {
+  font-size: 28px !important;
+  margin-bottom: 10px;
+}
+
+.temp {
+  font-size: 48px !important;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.weather-card p {
+  font-size: 18px;
+}
+
+/* ---------- contact form ---------- */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form label {
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-size: 18px;
+}
+
+.contact-form input {
+  padding: 8px;
+  font-size: 16px;
+}
+
+.contact-form textarea {
+  padding: 8px;
+  font-size: 16px;
+}
+
+.contact-form button {
+  margin-top: 20px;
+  padding: 10px;
+  font-size: 16px;
+  background-color: #1e3a5f;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background-color: #2e5a8f;
+}
+
+/* ---------- messages ---------- */
+.error {
+  color: red;
+  font-weight: bold;
+}
+
+.success {
+  color: green;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+/* phones */
+@media (max-width: 700px) {
+  .page {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .navbar {
+    flex-direction: column;
+  }
+
+  .links a {
+    margin: 0 10px;
+  }
+}
